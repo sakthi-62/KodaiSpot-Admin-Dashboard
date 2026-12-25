@@ -1,0 +1,48 @@
+.upload-area {
+    border: 2px dashed #cbd8cd;
+    border-radius: 12px;
+    padding: 32px 18px;
+    text-align: center;
+    background: #f8faf8;
+    color: #587b61;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.upload-area h3 {
+    margin: 5px 0 0;
+    color: #2d4435;
+    font-size: 17px;
+}
+
+.upload-area p {
+    margin: 0;
+    color: #7b857d;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.upload-area .btn {
+    margin-top: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.upload-area .btn input {
+    display: none;
+}
+
+.upload-area:hover {
+    border-color: #587b61;
+    background: #f3f7f3;
+}
+
+@media (max-width: 550px) {
+    .upload-area {
+        padding: 25px 12px;
+    }
+}

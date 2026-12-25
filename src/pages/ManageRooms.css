@@ -1,0 +1,106 @@
+/* ManageRooms.css */
+.s3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.row-stat {
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+}
+
+.row-stat strong {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .s3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.thumb {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  background: var(--green-bg);
+  font-size: 8px;
+  display: grid;
+  place-items: end center;
+  padding-bottom: 4px;
+  color: #6a8a74;
+  flex-shrink: 0;
+}
+
+.price {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Manage Rooms additional styles */
+
+.room-success,
+.room-error {
+  padding: 13px 16px;
+  border-radius: 9px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.room-success {
+  background: #edf7ef;
+  color: #28633b;
+  border: 1px solid #c9e5cf;
+}
+
+.room-error {
+  background: #fff0ef;
+  color: #a3332b;
+  border: 1px solid #f0ceca;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.room-error button {
+  border: 1px solid currentColor;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.empty-cell {
+  text-align: center;
+  padding: 35px !important;
+  color: #788078;
+}
+
+.thumb {
+  width: 65px;
+  height: 55px;
+  border-radius: 8px;
+  background: #f0f3ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  color: #718274;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 650px) {
+  .room-error {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

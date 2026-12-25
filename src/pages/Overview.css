@@ -1,0 +1,75 @@
+/* Overview.css */
+.s2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) {
+  .s2 { grid-template-columns: 1fr; }
+}
+
+.overview-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin: 16px 0 20px;
+}
+
+.refresh-btn,
+.retry-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #243b53;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.refresh-btn:hover,
+.retry-btn:hover {
+  background: #142d46;
+}
+
+.refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.overview-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+}
+
+.overview-message p {
+  margin: 0;
+}
+
+.overview-error {
+  padding: 24px;
+  border-left: 4px solid #dc5555;
+}
+
+.overview-error h3 {
+  margin: 0 0 8px;
+  color: #b42318;
+}
+
+.overview-error p {
+  margin-bottom: 16px;
+  color: #555555;
+}
+
+.refresh-spin {
+  animation: overview-spin 1s linear infinite;
+}
+
+@keyframes overview-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

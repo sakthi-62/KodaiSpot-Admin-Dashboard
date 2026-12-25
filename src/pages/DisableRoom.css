@@ -1,0 +1,41 @@
+.confirm-modal {
+    max-width: 430px;
+}
+
+.confirm-content {
+    text-align: center;
+    padding: 12px 10px;
+}
+
+.confirm-content>svg {
+    color: #bd8b38;
+    margin-bottom: 12px;
+}
+
+.confirm-content h3 {
+    margin: 0 0 10px;
+    color: #293d31;
+    font-size: 19px;
+}
+
+.confirm-content p {
+    color: #727b74;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.confirm-modal .modal-actions {
+    justify-content: center;
+}
+
+@media (max-width: 550px) {
+    .confirm-modal .modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .confirm-modal .modal-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

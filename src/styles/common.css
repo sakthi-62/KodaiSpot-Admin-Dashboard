@@ -1,0 +1,33 @@
+/* common.css */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 24px; overflow: hidden; }
+.card.pad { padding: 24px; }
+.card h3 { font-size: 20px; margin-bottom: 14px; }
+.card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 24px 28px 8px; flex-wrap: wrap; }
+.card-head h3 { margin: 0; }
+.row { display: flex; gap: 10px; align-items: center; }
+.between { justify-content: space-between; }
+.end { justify-content: flex-end; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; border-radius: 8px; border: 1px solid transparent; font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.btn.primary { background: var(--forest-dark); color: #fff; }
+.btn.primary:hover { background: var(--forest); }
+.btn.dark { background: var(--forest-dark); color: #e9c46a; letter-spacing: .08em; font-size: 11px; }
+.btn.outline { background: #fff; border-color: var(--line); color: var(--ink); }
+.btn.soft { background: var(--soft); color: var(--forest); border-color: #c9dccd; padding: 10px 14px; }
+.btn.sm { padding: 8px 14px; font-weight: 500; }
+.btn.block { width: 100%; }
+:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 99px; font-size: 12px; font-weight: 700; }
+.pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.pill.confirmed { background: var(--green-bg); color: #2c6b45; }
+.pill.pending { background: var(--amber-bg); color: #8a6a0c; }
+.pill.cancelled { background: var(--red-bg); color: #b13a3a; }
+.chip-icon { width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; flex-shrink: 0; }
+.chip-icon.green { background: var(--green-bg); color: var(--forest); }
+.chip-icon.sand { background: var(--sand); color: #6b5a30; }
+.chip-icon.blue { background: #e1ebee; color: #3d5a63; }
+.chip-icon.peach { background: #fbeadb; color: #b9742a; }
+.stats { display: grid; gap: 20px; margin-bottom: 24px; }
+.stats .card { margin: 0; }
+.stat { padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.stat-top { display: flex; justify-content: space-between; align-items: center; color: #4b564f; font-weight: 500; }
+.stat strong { font-family: var(--serif); font-size: 32px; font-weight: 500; }

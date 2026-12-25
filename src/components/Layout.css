@@ -1,0 +1,38 @@
+/* Layout.css */
+.layout { display: flex; min-height: 100vh; }
+.sidebar {
+  width: var(--side); flex-shrink: 0; background: var(--card); border-right: 1px solid var(--line);
+  display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; padding: 28px 16px 20px; overflow-y: auto; z-index: 50;
+}
+.side-head { display: flex; justify-content: space-between; align-items: flex-start; padding: 0 10px 28px; }
+.brand { display: flex; gap: 12px; align-items: center; }
+.brand h2 { font-size: 22px; line-height: 1.1; }
+.brand small { letter-spacing: .15em; font-size: 9px; }
+.brand-icon { color: var(--forest); }
+.sidebar nav { flex: 1; display: flex; flex-direction: column; gap: 6px; margin-top: 16px; }
+.nav-link { display: flex; align-items: center; gap: 14px; padding: 13px 16px; border-radius: 8px; color: #3a463e; font-weight: 500; }
+.nav-link:hover { background: #f4f1e8; }
+.nav-link.active { background: #efece3; color: var(--forest); font-weight: 700; }
+.nav-link.plain { background: none; border: 0; font: inherit; cursor: pointer; width: 100%; }
+.side-foot { border-top: 1px solid var(--line); padding-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.content { padding: 36px 44px 60px; max-width: 1600px; width: 100%; }
+.topbar, .icon-btn.close-btn, .overlay { display: none; }
+@media (max-width: 900px) {
+  .sidebar {
+    position: fixed; left: 0; top: 0; bottom: 0; width: min(290px, 85vw);
+    transform: translateX(-100%); transition: transform .28s ease; box-shadow: none;
+  }
+  .sidebar.open { transform: translateX(0); box-shadow: 8px 0 30px rgba(0,0,0,.18); }
+  .overlay { display: block; position: fixed; inset: 0; background: rgba(15,34,24,.45); opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 40; }
+  .overlay.show { opacity: 1; pointer-events: auto; }
+  .icon-btn.close-btn { display: grid; }
+  .topbar { display: flex; align-items: center; gap: 14px; padding: 12px 18px; background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 30; }
+  .crumb { flex: 1; font-family: var(--serif); }
+  .content { padding: 24px 16px 48px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sidebar, .overlay { transition: none; }
+}
+.icon-btn { background: var(--soft); border: 0; border-radius: 8px; width: 40px; height: 40px; display: grid; place-items: center; color: var(--forest); cursor: pointer; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; font-family: var(--serif); font-weight: 700; }

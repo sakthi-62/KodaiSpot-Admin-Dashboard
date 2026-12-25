@@ -1,0 +1,18 @@
+/* Login.css */
+.login { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+.login-art {
+  background: linear-gradient(180deg, rgba(20,40,40,.15), rgba(15,34,28,.85)),
+  linear-gradient(160deg, #6f8f91 0%, #3c5d5d 45%, #1b3a30 100%); color: #fff; display: flex; align-items: flex-end; padding: 56px;
+}
+.login-art h1 { font-size: clamp(36px, 5vw, 56px); font-weight: 500; margin-bottom: 14px; }
+.login-art p { max-width: 380px; line-height: 1.6; opacity: .9; }
+.login-form { display: grid; place-items: center; padding: 32px; background: #fbf9f3; }
+.login-box { width: 100%; max-width: 400px; }
+.logo-text { font-size: 18px; }
+.login-title { display: flex; align-items: center; gap: 8px; font-size: 28px; margin: 28px 0 24px; }
+.login-box .row { margin-bottom: 22px; }
+.login-box .btn { margin-bottom: 22px; }
+@media (max-width: 800px) {
+  .login { grid-template-columns: 1fr; }
+  .login-art { min-height: 220px; padding: 28px; }
+}
